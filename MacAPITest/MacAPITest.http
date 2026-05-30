@@ -1,0 +1,6 @@
+@MacAPITest_HostAddress = http://localhost:5104
+
+GET {{MacAPITest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
